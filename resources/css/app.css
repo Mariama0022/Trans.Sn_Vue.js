@@ -1,0 +1,15 @@
+/* Styles globaux pour Trans.Sn */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    min-height: 100%;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background-color: #f5f8f6;
+    color: #172b22;
+    -webkit-font-smoothing: antialiased;
+}
